@@ -1,0 +1,251 @@
+DestinationID,Name,State,Type,Popularity,BestTimeToVisit
+1,Taj Mahal,Uttar Pradesh,Historical,8.691906259,Nov-Feb
+2,Red Fort,Delhi,Historical,8.605031858,Nov-Mar
+3,Qutub Minar,Delhi,Historical,9.225372008,Oct-Mar
+4,Hampi,Karnataka,Historical,7.977385536,Sep-Mar
+5,Ajanta Caves,Maharashtra,Historical,8.399821878,Apr-Jun
+6,Ellora Caves,Maharashtra,Historical,7.648949544,Nov-Feb
+7,Konark Sun Temple,Odisha,Historical,9.145068342,Nov-Mar
+8,Khajuraho Temples,Madhya Pradesh,Historical,9.458704539,Oct-Mar
+9,Mysore Palace,Karnataka,Historical,9.260450137,Sep-Mar
+10,Amer Fort,Rajasthan,Historical,8.811952082,Apr-Jun
+11,Jaisalmer Fort,Rajasthan,Historical,8.177709283,Nov-Feb
+12,Mehrangarh Fort,Rajasthan,Historical,8.084317506,Nov-Mar
+13,Gateway of India,Maharashtra,Historical,9.114721643,Oct-Mar
+14,Victoria Memorial,West Bengal,Historical,8.551426231,Sep-Mar
+15,Charminar,Telangana,Historical,9.297389087,Apr-Jun
+16,Golconda Fort,Telangana,Historical,8.337332882,Nov-Feb
+17,Sanchi Stupa,Madhya Pradesh,Historical,7.524150402,Nov-Mar
+18,Chittorgarh Fort,Rajasthan,Historical,8.332572924,Oct-Mar
+19,Hawa Mahal,Rajasthan,Historical,9.017090236,Sep-Mar
+20,India Gate,Delhi,Historical,8.930902395,Apr-Jun
+21,Goa Beaches,Goa,Beach,9.321865627,Nov-Feb
+22,Marina Beach,Tamil Nadu,Beach,7.745073501,Nov-Mar
+23,Kovalam Beach,Kerala,Beach,7.883349652,Oct-Mar
+24,Varkala Beach,Kerala,Beach,9.182423104,Sep-Mar
+25,Radhanagar Beach,Andaman & Nicobar,Beach,9.416526131,Apr-Jun
+26,Puri Beach,Odisha,Beach,9.088205553,Nov-Feb
+27,Gokarna Beach,Karnataka,Beach,7.504499934,Nov-Mar
+28,Digha Beach,West Bengal,Beach,8.471855315,Oct-Mar
+29,Tarkarli Beach,Maharashtra,Beach,8.32051439,Sep-Mar
+30,Mandarmani Beach,West Bengal,Beach,7.930637907,Apr-Jun
+31,Shimla,Himachal Pradesh,Hill Station,8.534267494,Nov-Feb
+32,Manali,Himachal Pradesh,Hill Station,7.806330196,Nov-Mar
+33,Dharamshala,Himachal Pradesh,Hill Station,7.684440449,Oct-Mar
+34,Mussoorie,Uttarakhand,Hill Station,8.206055639,Sep-Mar
+35,Nainital,Uttarakhand,Hill Station,8.115627955,Apr-Jun
+36,Ooty,Tamil Nadu,Hill Station,8.152769658,Nov-Feb
+37,Kodaikanal,Tamil Nadu,Hill Station,8.874757886,Nov-Mar
+38,Munnar,Kerala,Hill Station,9.458687608,Oct-Mar
+39,Darjeeling,West Bengal,Hill Station,9.276722027,Sep-Mar
+40,Mount Abu,Rajasthan,Hill Station,9.451473448,Apr-Jun
+41,Gangtok,Sikkim,Hill Station,9.45205627,Nov-Feb
+42,Tawang,Arunachal Pradesh,Hill Station,8.854828173,Nov-Mar
+43,Coorg,Karnataka,Hill Station,8.935833781,Oct-Mar
+44,Chikmagalur,Karnataka,Hill Station,8.844208014,Sep-Mar
+45,Auli,Uttarakhand,Hill Station,8.987615299,Apr-Jun
+46,Kerala Backwaters,Kerala,Nature,8.666633063,Nov-Feb
+47,Valley of Flowers,Uttarakhand,Nature,7.726020725,Nov-Mar
+48,Sundarbans,West Bengal,Nature,9.072662351,Oct-Mar
+49,Chilika Lake,Odisha,Nature,8.015972831,Sep-Mar
+50,Loktak Lake,Manipur,Nature,8.180477326,Apr-Jun
+51,Pangong Lake,Ladakh,Nature,8.329362265,Nov-Feb
+52,Ziro Valley,Arunachal Pradesh,Nature,8.298754591,Nov-Mar
+53,Nubra Valley,Ladakh,Nature,8.399568313,Oct-Mar
+54,Spiti Valley,Himachal Pradesh,Nature,8.116931496,Sep-Mar
+55,Dzukou Valley,Nagaland,Nature,7.560629647,Apr-Jun
+56,Leh Ladakh,Ladakh,Adventure,8.779339175,Nov-Feb
+57,Rishikesh,Uttarakhand,Adventure,8.061326287,Nov-Mar
+58,Bir Billing,Himachal Pradesh,Adventure,8.648115222,Oct-Mar
+59,Rohtang Pass,Himachal Pradesh,Adventure,9.490122865,Sep-Mar
+60,Bungee Jumping in Rishikesh,Uttarakhand,Adventure,8.090294276,Apr-Jun
+61,River Rafting in Teesta,Sikkim,Adventure,9.255411352,Nov-Feb
+62,Sandakphu Trek,West Bengal,Adventure,9.379786904,Nov-Mar
+63,Kedarkantha Trek,Uttarakhand,Adventure,9.202094231,Oct-Mar
+64,Zanskar Valley,Ladakh,Adventure,7.995381522,Sep-Mar
+65,White Desert (Rann of Kutch),Gujarat,Adventure,8.264285623,Apr-Jun
+66,Varanasi,Uttar Pradesh,Spiritual,8.657185751,Nov-Feb
+67,Golden Temple,Punjab,Spiritual,7.593468222,Nov-Mar
+68,Kedarnath,Uttarakhand,Spiritual,7.599766915,Oct-Mar
+69,Badrinath,Uttarakhand,Spiritual,9.251449512,Sep-Mar
+70,Vaishno Devi,Jammu & Kashmir,Spiritual,8.302199786,Apr-Jun
+71,Tirupati,Andhra Pradesh,Spiritual,7.918856059,Nov-Feb
+72,Meenakshi Temple,Tamil Nadu,Spiritual,9.498128983,Nov-Mar
+73,Jagannath Temple,Odisha,Spiritual,9.365362187,Oct-Mar
+74,Somnath Temple,Gujarat,Spiritual,8.618525609,Sep-Mar
+75,Mahabodhi Temple,Bihar,Spiritual,8.051674305,Apr-Jun
+76,Kaziranga National Park,Assam,Wildlife,9.019776841,Nov-Feb
+77,Jim Corbett National Park,Uttarakhand,Wildlife,8.724365523,Nov-Mar
+78,Ranthambore National Park,Rajasthan,Wildlife,8.697245496,Oct-Mar
+79,Bandhavgarh National Park,Madhya Pradesh,Wildlife,8.482629445,Sep-Mar
+80,Kanha National Park,Madhya Pradesh,Wildlife,9.167168853,Apr-Jun
+81,Periyar Wildlife Sanctuary,Kerala,Wildlife,8.113730398,Nov-Feb
+82,Gir National Park,Gujarat,Wildlife,8.067416541,Nov-Mar
+83,Sundarbans National Park,West Bengal,Wildlife,9.255202769,Oct-Mar
+84,Hemis National Park,Ladakh,Wildlife,9.333748543,Sep-Mar
+85,Nagarhole National Park,Karnataka,Wildlife,7.877439168,Apr-Jun
+86,Jaipur,Rajasthan,City,8.093807911,Nov-Feb
+87,Udaipur,Rajasthan,City,8.322799779,Nov-Mar
+88,Jodhpur,Rajasthan,City,9.018383604,Oct-Mar
+89,Kolkata,West Bengal,City,8.686130971,Sep-Mar
+90,Mumbai,Maharashtra,City,7.864848872,Apr-Jun
+91,Delhi,Delhi,City,8.775155892,Nov-Feb
+92,Hyderabad,Telangana,City,7.842354722,Nov-Mar
+93,Bengaluru,Karnataka,City,9.116298425,Oct-Mar
+94,Chennai,Tamil Nadu,City,7.67865796,Sep-Mar
+95,Ahmedabad,Gujarat,City,8.187165617,Apr-Jun
+96,Statue of Unity,Gujarat,Monument,8.984287702,Nov-Feb
+97,Ramoji Film City,Telangana,Entertainment,8.882535315,Nov-Mar
+98,Living Root Bridges,Meghalaya,Nature,7.511446247,Oct-Mar
+99,Majuli Island,Assam,Nature,8.154277486,Sep-Mar
+100,Hogenakkal Falls,Tamil Nadu,Nature,8.550622272,Apr-Jun
+101,Dudhsagar Falls,Goa,Nature,9.357876872,Nov-Feb
+102,Athirappilly Falls,Kerala,Nature,7.901206475,Nov-Mar
+103,Bhimbetka Rock Shelters,Madhya Pradesh,Historical,9.293866271,Oct-Mar
+104,Lonar Crater,Maharashtra,Nature,9.032056857,Sep-Mar
+105,Orchha,Madhya Pradesh,Historical,9.36769562,Apr-Jun
+106,Jaisalmer Desert,Rajasthan,Desert,8.49482356,Nov-Feb
+107,Thar Desert,Rajasthan,Desert,8.670099992,Nov-Mar
+108,Banni Grasslands,Gujarat,Nature,8.180179995,Oct-Mar
+109,Kutch Desert,Gujarat,Desert,8.024075275,Sep-Mar
+110,Sambhar Lake,Rajasthan,Nature,8.885980061,Apr-Jun
+111,Shillong,Meghalaya,Hill Station,8.979764649,Nov-Feb
+112,Cherrapunji,Meghalaya,Nature,8.196505601,Nov-Mar
+113,Kohima,Nagaland,City,7.576534513,Oct-Mar
+114,Aizawl,Mizoram,City,9.46714704,Sep-Mar
+115,Imphal,Manipur,City,8.717346793,Apr-Jun
+116,Lakshadweep Islands,Lakshadweep,Beach,8.636073234,Nov-Feb
+117,Neil Island,Andaman & Nicobar,Beach,9.219798014,Nov-Mar
+118,Havelock Island,Andaman & Nicobar,Beach,7.698985654,Oct-Mar
+119,Daman,Daman & Diu,Beach,8.95364316,Sep-Mar
+120,Diu,Daman & Diu,Beach,7.928950862,Apr-Jun
+121,Gwalior Fort,Madhya Pradesh,Historical,8.624112218,Nov-Feb
+122,Bara Imambara,Uttar Pradesh,Historical,7.791202933,Nov-Mar
+123,Rani ki Vav,Gujarat,Historical,9.31595004,Oct-Mar
+124,Warangal Fort,Telangana,Historical,7.921320004,Sep-Mar
+125,Bekal Fort,Kerala,Historical,8.136472031,Apr-Jun
+126,Murud Janjira Fort,Maharashtra,Historical,8.271757062,Nov-Feb
+127,Bidar Fort,Karnataka,Historical,8.132745077,Nov-Mar
+128,Kangra Fort,Himachal Pradesh,Historical,7.513479447,Oct-Mar
+129,Daulatabad Fort,Maharashtra,Historical,9.066328358,Sep-Mar
+130,Tughlaqabad Fort,Delhi,Historical,9.460634458,Apr-Jun
+131,Kumbhalgarh Fort,Rajasthan,Historical,8.853926859,Nov-Feb
+132,Lingaraj Temple,Odisha,Historical,8.188672008,Nov-Mar
+133,Shore Temple,Tamil Nadu,Historical,7.813559347,Oct-Mar
+134,Pattadakal,Karnataka,Historical,7.743269418,Sep-Mar
+135,Chand Baori,Rajasthan,Historical,9.398122785,Apr-Jun
+136,Jantar Mantar (Jaipur),Rajasthan,Historical,8.153562079,Nov-Feb
+137,Agra Fort,Uttar Pradesh,Historical,8.863570277,Nov-Mar
+138,Golghar,Bihar,Historical,9.195643437,Oct-Mar
+139,Udayagiri Caves,Madhya Pradesh,Historical,8.426322913,Sep-Mar
+140,Basgo Monastery,Ladakh,Historical,8.907807741,Apr-Jun
+141,Lansdowne,Uttarakhand,Hill Station,7.618133332,Nov-Feb
+142,Kasauli,Himachal Pradesh,Hill Station,7.601039201,Nov-Mar
+143,Kalimpong,West Bengal,Hill Station,8.299735699,Oct-Mar
+144,Yercaud,Tamil Nadu,Hill Station,7.830541228,Sep-Mar
+145,Coonoor,Tamil Nadu,Hill Station,9.388011429,Apr-Jun
+146,Ponmudi,Kerala,Hill Station,8.37384412,Nov-Feb
+147,Saputara,Gujarat,Hill Station,7.770934467,Nov-Mar
+148,Haflong,Assam,Hill Station,7.692741092,Oct-Mar
+149,Netarhat,Jharkhand,Hill Station,7.812523861,Sep-Mar
+150,Araku Valley,Andhra Pradesh,Hill Station,8.86387233,Apr-Jun
+151,Baga Beach,Goa,Beach,9.450175079,Nov-Feb
+152,Calangute Beach,Goa,Beach,9.000248319,Nov-Mar
+153,Colva Beach,Goa,Beach,9.072635914,Oct-Mar
+154,Alibaug Beach,Maharashtra,Beach,9.484797547,Sep-Mar
+155,Karwar Beach,Karnataka,Beach,7.933121409,Apr-Jun
+156,Kanyakumari Beach,Tamil Nadu,Beach,8.967583118,Nov-Feb
+157,Rushikonda Beach,Andhra Pradesh,Beach,7.607643334,Nov-Mar
+158,Chandipur Beach,Odisha,Beach,8.533439719,Oct-Mar
+159,Bekal Beach,Kerala,Beach,8.01756636,Sep-Mar
+160,Paradise Beach (Puducherry),Puducherry,Beach,8.03668464,Apr-Jun
+161,Nohkalikai Falls,Meghalaya,Nature,7.738547102,Nov-Feb
+162,Duduma Falls,Odisha,Nature,7.54477047,Nov-Mar
+163,Jog Falls,Karnataka,Nature,8.168780569,Oct-Mar
+164,Bhagsu Waterfall,Himachal Pradesh,Nature,7.818366934,Sep-Mar
+165,Tirthan Valley,Himachal Pradesh,Nature,7.554650205,Apr-Jun
+166,Silent Valley National Park,Kerala,Nature,7.967520191,Nov-Feb
+167,Great Rann of Kutch,Gujarat,Nature,9.185298189,Nov-Mar
+168,Marble Rocks (Bhedaghat),Madhya Pradesh,Nature,7.634504263,Oct-Mar
+169,Talakaveri,Karnataka,Nature,7.686748943,Sep-Mar
+170,Agumbe,Karnataka,Nature,7.848982806,Apr-Jun
+171,Paragliding in Solang Valley,Himachal Pradesh,Adventure,7.721043377,Nov-Feb
+172,Skiing in Gulmarg,Jammu & Kashmir,Adventure,9.486279939,Nov-Mar
+173,Scuba Diving in Havelock,Andaman & Nicobar,Adventure,7.72225221,Oct-Mar
+174,Trek to Hampta Pass,Himachal Pradesh,Adventure,8.360692115,Sep-Mar
+175,Valley Crossing in Rishikesh,Uttarakhand,Adventure,8.866219314,Apr-Jun
+176,Chadar Trek,Ladakh,Adventure,8.165093922,Nov-Feb
+177,Brahmaputra River Rafting,Arunachal Pradesh,Adventure,9.446896779,Nov-Mar
+178,Sandboarding in Jaisalmer,Rajasthan,Adventure,8.544351694,Oct-Mar
+179,Mechuka Valley,Arunachal Pradesh,Adventure,8.299149271,Sep-Mar
+180,Anamudi Peak,Kerala,Adventure,8.091363134,Apr-Jun
+181,Shirdi,Maharashtra,Spiritual,9.236840653,Nov-Feb
+182,Dwarka,Gujarat,Spiritual,8.332585022,Nov-Mar
+183,Haridwar,Uttarakhand,Spiritual,8.872498744,Oct-Mar
+184,Rameswaram,Tamil Nadu,Spiritual,7.816345212,Sep-Mar
+185,Palani Temple,Tamil Nadu,Spiritual,8.242881343,Apr-Jun
+186,Kamakhya Temple,Assam,Spiritual,8.118994457,Nov-Feb
+187,Hemkund Sahib,Uttarakhand,Spiritual,8.843079931,Nov-Mar
+188,Ajmer Sharif Dargah,Rajasthan,Spiritual,8.202625979,Oct-Mar
+189,Sringeri,Karnataka,Spiritual,8.649611763,Sep-Mar
+190,Sabarimala,Kerala,Spiritual,9.150588626,Apr-Jun
+191,Tadoba National Park,Maharashtra,Wildlife,8.072256876,Nov-Feb
+192,Sariska Tiger Reserve,Rajasthan,Wildlife,8.419905789,Nov-Mar
+193,Panna National Park,Madhya Pradesh,Wildlife,7.672819737,Oct-Mar
+194,Dudhwa National Park,Uttar Pradesh,Wildlife,7.764994889,Sep-Mar
+195,Manas National Park,Assam,Wildlife,9.092972455,Apr-Jun
+196,Namdapha National Park,Arunachal Pradesh,Wildlife,8.393643742,Nov-Feb
+197,Bhadra Wildlife Sanctuary,Karnataka,Wildlife,9.43385527,Nov-Mar
+198,Mudumalai National Park,Tamil Nadu,Wildlife,8.2558932,Oct-Mar
+199,Kuno National Park,Madhya Pradesh,Wildlife,9.112874174,Sep-Mar
+200,Simlipal National Park,Odisha,Wildlife,7.77167519,Apr-Jun
+201,Surat,Gujarat,City,7.653509094,Nov-Feb
+202,Pune,Maharashtra,City,8.246718656,Nov-Mar
+203,Lucknow,Uttar Pradesh,City,9.042840186,Oct-Mar
+204,Patna,Bihar,City,7.963483704,Sep-Mar
+205,Bhopal,Madhya Pradesh,City,8.456754675,Apr-Jun
+206,Guwahati,Assam,City,9.282226276,Nov-Feb
+207,Thiruvananthapuram,Kerala,City,8.560557284,Nov-Mar
+208,Madurai,Tamil Nadu,City,9.232664943,Oct-Mar
+209,Dehradun,Uttarakhand,City,7.65054329,Sep-Mar
+210,Ranchi,Jharkhand,City,8.277611273,Apr-Jun
+211,Magnetic Hill,Ladakh,Unique,8.188261258,Nov-Feb
+212,Ross Island,Andaman & Nicobar,Unique,9.149424673,Nov-Mar
+213,Kuldhara Village,Rajasthan,Unique,7.971646077,Oct-Mar
+214,Mawlynnong Village,Meghalaya,Unique,8.3782447,Sep-Mar
+215,Sandakphu,West Bengal,Unique,7.584036611,Apr-Jun
+216,Zanskar River,Ladakh,Unique,9.3672022,Nov-Feb
+217,Living Chola Temples,Tamil Nadu,Historical,9.144764642,Nov-Mar
+218,Bhuj,Gujarat,Cultural,9.034168574,Oct-Mar
+219,Kanchipuram,Tamil Nadu,Cultural,9.237610355,Sep-Mar
+220,Hampi Bazaar,Karnataka,Cultural,8.869504608,Apr-Jun
+221,Chopta,Uttarakhand,Nature,8.719051822,Nov-Feb
+222,Gurez Valley,Jammu & Kashmir,Nature,8.240843057,Nov-Mar
+223,Tawang Monastery,Arunachal Pradesh,Spiritual,8.936949816,Oct-Mar
+224,Majorda Beach,Goa,Beach,8.077912596,Sep-Mar
+225,Zuluk,Sikkim,Hill Station,8.793334589,Apr-Jun
+226,Kurseong,West Bengal,Hill Station,7.721478394,Nov-Feb
+227,Daringbadi,Odisha,Hill Station,8.882153319,Nov-Mar
+228,Valparai,Tamil Nadu,Hill Station,8.534275498,Oct-Mar
+229,Mandu,Madhya Pradesh,Historical,7.60393591,Sep-Mar
+230,Tehri Lake,Uttarakhand,Nature,7.619039723,Apr-Jun
+231,Bhuntar,Himachal Pradesh,Nature,7.78825614,Nov-Feb
+232,Nalanda,Bihar,Historical,8.789144742,Nov-Mar
+233,Binsar,Uttarakhand,Nature,7.782973981,Oct-Mar
+234,Mawphlang Sacred Forest,Meghalaya,Nature,9.42096054,Sep-Mar
+235,Shekhawati,Rajasthan,Cultural,8.734064598,Apr-Jun
+236,Bastar,Chhattisgarh,Cultural,8.424772792,Nov-Feb
+237,Champaner,Gujarat,Historical,8.160740974,Nov-Mar
+238,Unakoti,Tripura,Historical,8.127785897,Oct-Mar
+239,Itanagar,Arunachal Pradesh,City,8.757659225,Sep-Mar
+240,Dimapur,Nagaland,City,8.518452202,Apr-Jun
+241,Karimganj,Assam,Nature,7.668642705,Nov-Feb
+242,Kavaratti,Lakshadweep,Beach,9.164688152,Nov-Mar
+243,Minicoy Island,Lakshadweep,Beach,9.068862539,Oct-Mar
+244,Bhaderwah,Jammu & Kashmir,Hill Station,9.011521245,Sep-Mar
+245,Pelling,Sikkim,Hill Station,9.459953314,Apr-Jun
+246,Auroville,Puducherry,Cultural,8.617311411,Nov-Feb
+247,Mandu Fort,Madhya Pradesh,Historical,9.153509849,Nov-Mar
+248,Malvan,Maharashtra,Beach,7.879027093,Oct-Mar
+249,Tinsukia,Assam,Nature,8.894284044,Sep-Mar
+250,Yadagirigutta,Telangana,Spiritual,9.151090723,Apr-Jun
